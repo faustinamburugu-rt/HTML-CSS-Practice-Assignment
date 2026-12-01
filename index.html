@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-logo" href="#home" aria-label="Your website home">
+            <img src="mylogo.jpg" alt="Personal profile website logo">
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="header-button" href="#contact">Get in touch</a>
+    </header>
+
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-copy">
+                <h1>Hello, World! I'm Faustina Mburugu.</h1>
+                <p>I'm a web developer and designer with a passion for creating beautiful and functional websites.</p>
+               <a class="hero-button" href="#contact">Get in touch</a>  
+            </div>
+            <div class="hero-image">
+                <img src="https://i.pinimg.com/1200x/ed/50/0c/ed500c2612dfd251f2a20f204c8e9cfa.jpg" alt="Portrait for Faustina Mburugu's personal profile">
+            </div>
+        </section>
+        <section class="about" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-profile">
+                    <img src="https://i.pinimg.com/736x/4f/52/25/4f522542298c6b5279b7f046aa925b02.jpg" alt="Portrait of Faustina Mburugu">
+                    <div class="about-text">
+                        <p>Welcome to my personal profile! I'm a passionate web developer and designer dedicated to creating engaging and user-friendly websites.</p>
+                    </div>
+                </div>
+                <div class="about-values">
+                    <div class="mission">
+                        <h3>My Mission</h3>
+                        <p>To create digital experiences that are not only visually appealing but also provide real value to users.</p>
+                    </div>
+                    <div class="vision">
+                        <h3>My Vision</h3>
+                        <p>To be a leading web developer and designer who creates innovative solutions that make a positive impact on the digital landscape.</p>
+                    </div>
+                    <div class="innovation">
+                        <h3>My Innovation</h3>
+                        <p>I strive to stay ahead of the curve by exploring new technologies and techniques to deliver cutting-edge web experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="skills" id="skills">
+            <h2>My Skills</h2>
+            <div class="skills-list">
+                <article class="skill-card">
+                    <img src="https://i.pinimg.com/736x/1f/52/84/1f5284e37845564a547e1e740649dee2.jpg" alt="HTML logo">
+                    <div>
+                        <h3>HTML</h3>
+                        <p>I am proficient in creating semantic and accessible HTML structures.</p>
+                        <a class="skills button" href="#view-more-html" target="_blank">View More</a>
+                    </div>
+                </article>
+                <article class="skill-card">
+                    <img src="https://i.pinimg.com/1200x/39/d8/97/39d897b25f0ec8cf71dbbdb50231171a.jpg" alt="CSS logo">
+                    <div>
+                        <h3>CSS</h3>
+                        <p>I am skilled in designing responsive and visually appealing CSS layouts.</p>
+                        <a class="skills button" href="#view-more-css" target="_blank">View More</a>
+                    </div>
+                </article>
+                <article class="skill-card">
+                    <img src="https://i.pinimg.com/1200x/28/b0/d1/28b0d189571e22609f0e9378da7b09a4.jpg" alt="JavaScript logo">
+                    <div>
+                        <h3>JavaScript</h3>
+                        <p>I am proficient in writing clean, maintainable, and efficient JavaScript code.</p>
+                        <a class="skills button" href="#view-more-javascript" target="_blank">View More</a>
+                    </div>
+                </article>
+                <article class="skill-card">
+                    <img src="https://i.pinimg.com/736x/30/0a/37/300a3791ad0b110ef5bc16777bfcad06.jpg" alt="UI/UX design logo">
+                    <div>
+                        <h3>UI/UX Design</h3>
+                        <p>I am skilled in creating intuitive and user-friendly interfaces.</p>
+                        <a class="skills button" href="#view-more-ux" target="_blank">View More</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="contact" id="CONTACT">
+            <h2>Get in Touch</h2>
+            <p>Have a project in mind or want to discuss potential opportunities? Feel free to reach out!</p>
+            <form class="contact-form" action= "mailto:faustina@example.com" method="POST" enctype="text/plain">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+                <a class="header-button" href="mailto:faustina@example.com?subject=Contact%20Form&body=Name:%20%0AEmail:%20%0AMessage:%20" target="_blank">Send Message</a>
+            </form>
+        </section>
+    </main>
+    <footer class="site footer" aria-label="footer">
+        <p>&copy; 2026 Faustina Mburugu. All rights reserved.</p>
+    </footer>
+</body>
+</html>
